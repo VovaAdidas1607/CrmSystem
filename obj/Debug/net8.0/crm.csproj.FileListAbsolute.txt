@@ -1,0 +1,17 @@
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\crm.csproj.AssemblyReference.cache
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\crm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\crm.AssemblyInfoInputs.cache
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\crm.AssemblyInfo.cs
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\crm.csproj.CoreCompileInputs.cache
+C:\Users\Академия\source\repos\crm\bin\Debug\net8.0\crm.exe
+C:\Users\Академия\source\repos\crm\bin\Debug\net8.0\crm.deps.json
+C:\Users\Академия\source\repos\crm\bin\Debug\net8.0\crm.runtimeconfig.json
+C:\Users\Академия\source\repos\crm\bin\Debug\net8.0\crm.dll
+C:\Users\Академия\source\repos\crm\bin\Debug\net8.0\crm.pdb
+C:\Users\Академия\source\repos\crm\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\crm.csproj.Up2Date
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\crm.dll
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\refint\crm.dll
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\crm.pdb
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\crm.genruntimeconfig.cache
+C:\Users\Академия\source\repos\crm\obj\Debug\net8.0\ref\crm.dll
